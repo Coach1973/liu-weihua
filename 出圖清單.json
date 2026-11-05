@@ -1,0 +1,335 @@
+[
+  {
+    "id": "IMG-001",
+    "section": "開場主視覺",
+    "type": "實景修飾",
+    "ratio": "4:5",
+    "reference": "本人正式照片（待本人提供）",
+    "prompt": "Professional portrait of a senior Taiwanese businessman in his sixties wearing a navy suit and light blue shirt, warm confident smile, standing by a bright window in a modern office, soft golden backlight, shallow depth of field, upper body framing with face in upper third. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "開場主視覺個人照，以本人照片修飾成溫暖明亮的形象照。"
+  },
+  {
+    "id": "IMG-002",
+    "section": "學經歷・重要時刻",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt": "Sunlit university campus in California with palm trees, red-tile roofed academic buildings and graduate students walking on a wide lawn, late afternoon sun. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "加州大學研究所求學時期的校園意象。"
+  },
+  {
+    "id": "IMG-003",
+    "section": "學經歷・重要時刻",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt": "Times Square at dusk with a giant electronic stock market display wall glowing with green ticker numbers, crowds below, celebratory atmosphere of a company listing day. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "協助中國科技公司赴納斯達克上市的意象。"
+  },
+  {
+    "id": "IMG-004",
+    "section": "學經歷・重要時刻",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt": "Formal policy research meeting room in Beijing, long wooden conference table with documents, tea cups and microphones, large windows with soft daylight, no identifiable faces. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "2002 年國務院發展研究中心課題組研究會議意象。"
+  },
+  {
+    "id": "IMG-005",
+    "section": "學經歷・重要時刻",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt": "Classic Chinese university main building with columns and a bright lawn in early autumn, clear blue sky, a few students on bicycles, calm academic atmosphere. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "2011 年受邀組建清華大學「產業與資本研究中心」意象。"
+  },
+  {
+    "id": "IMG-006",
+    "section": "專長・大卡",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference": "無",
+    "prompt": "Wide view of a modern trading floor and stock exchange market site with large screens of rising charts, warm light spilling across desks, sense of opportunity and global capital flow. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "核心專長：跨境上市與美國資本市場。"
+  },
+  {
+    "id": "IMG-007",
+    "section": "專長・小卡",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt": "Close-up of a boardroom table with a corporate governance handbook, fountain pen and neatly organized documents, morning sunlight, sense of order and integrity. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "專長：規範公司治理。"
+  },
+  {
+    "id": "IMG-008",
+    "section": "專長・小卡",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt": "Hands of diverse professionals fitting large puzzle pieces together on a bright meeting table, top-down view, warm light, teamwork and resource integration. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "專長：整合優勢資源、提升競爭實力。"
+  },
+  {
+    "id": "IMG-009",
+    "section": "專長・小卡",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt": "Two business people shaking hands over a table with a term sheet and laptop showing growth charts, viewed from shoulder height with faces out of frame, bright office. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "專長：投融資與輔導上市。"
+  },
+  {
+    "id": "IMG-010",
+    "section": "專長・小卡",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt": "Elegant meeting between government advisers and entrepreneurs around a round table in a sunlit lounge, documents and tea, faces softly out of focus. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "專長：政府諮詢與企業指導。"
+  },
+  {
+    "id": "IMG-011",
+    "section": "生活事蹟・時間軸",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference": "無",
+    "prompt": "Silicon Valley era internet boom illustration-like photo: early 2000s computer monitors showing web portals in a bright startup office, warm afternoon sun. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "2000 年前後中國網路公司赴美上市浪潮。"
+  },
+  {
+    "id": "IMG-012",
+    "section": "生活事蹟・時間軸",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference": "無",
+    "prompt": "A freshly printed Chinese business guide book lying open on a desk next to reading glasses and a cup of tea, sunlight across the pages, pages blank without readable text. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "《中小企業海外上市指南》出版意象。"
+  },
+  {
+    "id": "IMG-013",
+    "section": "生活事蹟・時間軸",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference": "無",
+    "prompt": "Panoramic view of terraced fields and mountain villages in Yunnan at sunrise, mist in the valleys, a small village school with a red flag in the distance. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "雲南偏遠山區的支教之路。"
+  },
+  {
+    "id": "IMG-014",
+    "section": "公益足跡・開場",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt": "Young university volunteer teachers playing and reading with rural ethnic minority children in front of a simple mountain village school in Yunnan, bright sunlight, joyful candid moment, children's faces turned partly away. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "公益足跡開場：大學生支教隊與留守兒童。"
+  },
+  {
+    "id": "IMG-015",
+    "section": "公益足跡・時間線",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt": "Group of Taiwanese and mainland Chinese university students in matching T-shirts attending a pre-departure training workshop, sticky notes on a whiteboard, energetic and warm. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "行前訓練：兩岸大學生組成支教隊。"
+  },
+  {
+    "id": "IMG-016",
+    "section": "公益足跡・時間線",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt": "Mountain road in Sichuan with a small bus carrying volunteers winding toward a remote village, green hills, sunny sky. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "指派隊伍：前往雲南、四川偏遠地區。"
+  },
+  {
+    "id": "IMG-017",
+    "section": "公益足跡・時間線",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt": "Inside a simple rural classroom, a young volunteer teacher at a chalkboard while children raise their hands eagerly, sunlight through wooden windows. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "在地教學：陪伴留守兒童學習。"
+  },
+  {
+    "id": "IMG-018",
+    "section": "媒體牆・縮圖",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference": "無",
+    "prompt": "Hardcover Chinese business book on overseas listing standing on a sunlit wooden shelf, blank cover design without text. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "媒體牆縮圖：《中小企業海外上市指南》出版。"
+  },
+  {
+    "id": "IMG-019",
+    "section": "媒體牆・縮圖",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference": "無",
+    "prompt": "Policy research report documents with charts spread on a conference table in a government think tank, soft daylight. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "媒體牆縮圖：國務院發展研究中心課題組。"
+  },
+  {
+    "id": "IMG-020",
+    "section": "媒體牆・縮圖",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference": "無",
+    "prompt": "University research center entrance hall with glass doors and warm wood interior, bright and welcoming, no signage text. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "媒體牆縮圖：清華大學產業與資本研究中心。"
+  },
+  {
+    "id": "IMG-021",
+    "section": "媒體牆・縮圖",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference": "無",
+    "prompt": "Electronic stock ticker wall glowing at night with green and blue lights, celebratory listing day mood. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "媒體牆縮圖：新浪赴 NASDAQ 上市。"
+  },
+  {
+    "id": "IMG-022",
+    "section": "媒體牆・縮圖",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference": "無",
+    "prompt": "Early 2000s web portal office with CRT monitors and engineers at work, warm nostalgic light. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "媒體牆縮圖：網易赴 NASDAQ 上市。"
+  },
+  {
+    "id": "IMG-023",
+    "section": "媒體牆・縮圖",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference": "無",
+    "prompt": "Rising stock chart on a large monitor in a bright office, coffee cup in foreground. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "媒體牆縮圖：搜狐赴 NASDAQ 上市。"
+  },
+  {
+    "id": "IMG-024",
+    "section": "媒體牆・縮圖",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference": "無",
+    "prompt": "Airplane wing over clouds at sunrise, symbolizing travel booking and journeys. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "媒體牆縮圖：攜程赴 NASDAQ 上市。"
+  },
+  {
+    "id": "IMG-025",
+    "section": "媒體牆・縮圖",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference": "無",
+    "prompt": "Rural village school courtyard in Sichuan mountains with children playing and volunteers watching, sunny day. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "媒體牆縮圖：兩岸大學生支教隊。"
+  },
+  {
+    "id": "IMG-026",
+    "section": "照片牆",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "建議改用本人提供的真實活動照片",
+    "prompt": "Bright modern stock exchange lobby with large ticker displays and businesspeople in suits seen from behind. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "照片牆（上市與商務）示意圖，建議以本人真實活動照片替換。"
+  },
+  {
+    "id": "IMG-027",
+    "section": "照片牆",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "建議改用本人提供的真實活動照片",
+    "prompt": "International bankers, lawyers and accountants collaborating around a table full of prospectus documents, faces out of frame. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "照片牆（上市與商務）示意圖，建議以本人真實活動照片替換。"
+  },
+  {
+    "id": "IMG-028",
+    "section": "照片牆",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "建議改用本人提供的真實活動照片",
+    "prompt": "Handshake between business partners in a glass-walled Hong Kong office overlooking Victoria Harbour, daylight. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "照片牆（上市與商務）示意圖，建議以本人真實活動照片替換。"
+  },
+  {
+    "id": "IMG-029",
+    "section": "照片牆",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "建議改用本人提供的真實活動照片",
+    "prompt": "Boardroom with leather chairs and city skyline view in the morning sun, empty and orderly. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "照片牆（上市與商務）示意圖，建議以本人真實活動照片替換。"
+  },
+  {
+    "id": "IMG-030",
+    "section": "照片牆",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "建議改用本人提供的真實活動照片",
+    "prompt": "Speaker podium at a business forum in a hotel ballroom, audience seen from behind, warm stage lights. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "照片牆（研究與講座）示意圖，建議以本人真實活動照片替換。"
+  },
+  {
+    "id": "IMG-031",
+    "section": "照片牆",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "建議改用本人提供的真實活動照片",
+    "prompt": "Academic seminar room at a Beijing university with a projector screen showing abstract charts, attendees from behind. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "照片牆（研究與講座）示意圖，建議以本人真實活動照片替換。"
+  },
+  {
+    "id": "IMG-032",
+    "section": "照片牆",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "建議改用本人提供的真實活動照片",
+    "prompt": "Stack of research reports and a laptop on a library desk with afternoon light. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "照片牆（研究與講座）示意圖，建議以本人真實活動照片替換。"
+  },
+  {
+    "id": "IMG-033",
+    "section": "照片牆",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "建議改用本人提供的真實活動照片",
+    "prompt": "Small advisory meeting with entrepreneurs over tea in a bright lounge, faces softly blurred. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "照片牆（研究與講座）示意圖，建議以本人真實活動照片替換。"
+  },
+  {
+    "id": "IMG-034",
+    "section": "照片牆",
+    "type": "概念",
+    "ratio": "4:5",
+    "reference": "建議改用本人提供的真實活動照片",
+    "prompt": "Rural children holding new picture books, smiling, in a sunny village schoolyard, faces partly turned. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "照片牆（支教公益）示意圖，建議以本人真實活動照片替換。"
+  },
+  {
+    "id": "IMG-035",
+    "section": "照片牆",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "建議改用本人提供的真實活動照片",
+    "prompt": "Volunteer teacher helping a child with homework at a wooden desk, warm window light. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "照片牆（支教公益）示意圖，建議以本人真實活動照片替換。"
+  },
+  {
+    "id": "IMG-036",
+    "section": "照片牆",
+    "type": "概念",
+    "ratio": "4:5",
+    "reference": "建議改用本人提供的真實活動照片",
+    "prompt": "Volunteers hiking a mountain path in Yunnan carrying boxes of school supplies, sunrise. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "照片牆（支教公益）示意圖，建議以本人真實活動照片替換。"
+  },
+  {
+    "id": "IMG-037",
+    "section": "照片牆",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "建議改用本人提供的真實活動照片",
+    "prompt": "Team photo of smiling university volunteers in matching shirts in front of a mountain school, seen from a distance. Warm sunny editorial photography, golden morning light, optimistic mood, natural colors, high detail, no text, no logos, no watermarks.",
+    "zh": "照片牆（支教公益）示意圖，建議以本人真實活動照片替換。"
+  }
+]
